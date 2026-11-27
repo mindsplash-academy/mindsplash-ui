@@ -9,9 +9,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ProgramLocations from "@/app/_components/ProgramLocations";
 
 export const metadata: Metadata = {
-  title: "Math & Science Olympiad Coaching in Hyderabad | MindSplash Academy",
+  title: "Olympiad Coaching in Kokapet & Hyderabad | MindSplash Academy",
   description:
-    "Explore Olympiad preparation in Hyderabad with focused academic learning, problem-solving practice and subject preparation.",
+    "Explore Maths and Science Olympiad preparation for grades 6–10 at MindSplash Academy, including our Kokapet centre in Hyderabad.",
   keywords: [
     "Olympiad preparation Hyderabad",
     "Olympiad coaching Hyderabad",
@@ -20,10 +20,13 @@ export const metadata: Metadata = {
     "Math Olympiad preparation Hyderabad",
     "Science Olympiad preparation Hyderabad",
     "Olympiad problem solving Hyderabad"
+    ,"Olympiad coaching Kokapet",
+    "Math Olympiad coaching Kokapet",
+    "Science Olympiad coaching Kokapet"
   ],
   openGraph: {
-    title: "Math & Science Olympiad Coaching in Hyderabad | MindSplash Academy",
-    description: "Explore Olympiad preparation in Hyderabad with focused academic learning, problem-solving practice and subject preparation.",
+    title: "Olympiad Coaching in Kokapet & Hyderabad | MindSplash Academy",
+    description: "Explore Maths and Science Olympiad preparation for grades 6–10 at MindSplash Academy, including our Kokapet centre in Hyderabad.",
     type: "website", url: "https://mindsplash.in/programs/olympiads",
   },
   alternates: { canonical: "/programs/olympiads" },
@@ -60,7 +63,7 @@ export default function OlympiadsPage() {
           <Trophy className="w-4 h-4" /> Olympiad Training
         </div>
         <h1 className="font-bold text-3xl md:text-5xl lg:text-6xl text-foreground leading-tight tracking-tight mb-4 max-w-4xl">
-          Olympiad Coaching in Hyderabad
+          Olympiad Coaching in Kokapet & Hyderabad
         </h1>
         <p className="text-lg md:text-xl text-foreground/90 font-medium max-w-2xl">
           IOQM, AMC 8/10/12 & science Olympiad training for grades 6-10, led by a National Math Olympiad awardee from IIT Madras.
@@ -122,6 +125,13 @@ export default function OlympiadsPage() {
       </section>
 
       <ProgramLocations programme="Olympiad preparation" />
+
+      <section className="w-[85%] lg:w-[75%] mx-auto mb-16">
+        <h2 className="mb-4 text-2xl font-bold text-secondary md:text-3xl">Olympiad coaching at our Kokapet centre</h2>
+        <p className="text-description leading-relaxed">
+          MindSplash Academy offers Olympiad preparation for students in grades 6–10 at our Kokapet centre, located on the 4th Floor, Raichandani Business Bay, opposite Rajapushpa Regalia, Hyderabad 500075. The programme includes preparation for mathematics competitions such as IOQM and AMC, as well as science Olympiads. Contact the <Link href="/branches/kokapet" className="text-gradient-start hover:underline">Kokapet centre</Link> to confirm current subjects and class schedules.
+        </p>
+      </section>
 
       <section className="w-[85%] lg:w-[75%] mx-auto mb-20">
         <h2 className="mb-10"><Heading content="Olympiad " /><GradientHeading content="FAQs" /></h2>

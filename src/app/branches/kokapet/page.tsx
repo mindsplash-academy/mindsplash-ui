@@ -32,7 +32,7 @@ const PROGRAMS = [
   { name: "IB MYP", grades: "Years 4 & 5", href: "/programs#ib-myp-program-heading" },
   { name: "IB DP", grades: "Diploma Programme", href: "/programs#ib-dp-program-heading" },
   { name: "IGCSE", grades: "Cambridge IGCSE subjects", href: "/programs#igcse-program-heading" },
-  { name: "Olympiads", grades: "Grades 6-10", href: "/programs#olympiad-program-heading" },
+  { name: "Olympiads", grades: "Grades 6-10", href: "/programs/olympiads" },
   { name: "SAT / PSAT", grades: "University admission prep", href: "/programs#exam-prep-program-heading" },
   { name: "Primary", grades: "Grade 5 & below", href: "/programs#primary-program-heading" },
 ];
