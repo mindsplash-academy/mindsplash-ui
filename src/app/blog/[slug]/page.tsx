@@ -316,6 +316,26 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </p>
           ) : null}
 
+          {post.comparisonTable ? (
+            <div className="my-8 overflow-x-auto rounded-xl border border-card-border">
+              <table className="w-full min-w-[620px] border-collapse text-left text-sm text-slate-700 md:text-base">
+                <caption className="bg-secondary-foreground px-4 py-3 text-left font-semibold">{post.comparisonTable.caption}</caption>
+                <thead className="bg-secondary-foreground">
+                  <tr>{post.comparisonTable.headers.map((header) => <th key={header} scope="col" className="border-t border-card-border px-4 py-3 font-bold text-gradient-start">{header}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {post.comparisonTable.rows.map((row, rowIndex) => (
+                    <tr key={`${rowIndex}-${row[0]}`} className="odd:bg-white even:bg-secondary-foreground/50">
+                      {row.map((cell, cellIndex) => cellIndex === 0
+                        ? <th key={`${rowIndex}-${cellIndex}`} scope="row" className="border-t border-card-border px-4 py-3 font-semibold">{cell}</th>
+                        : <td key={`${rowIndex}-${cellIndex}`} className="border-t border-card-border px-4 py-3 leading-6">{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
+
           {post.sections.map((section) => (
             <section key={section.heading} className="mb-6">
               <h2 className="mb-2 text-xl font-bold leading-snug text-gradient-start md:text-2xl">{section.heading}</h2>
@@ -347,6 +367,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   </div>
                 ))}
               </div>
+            </section>
+          ) : null}
+          {post.sources?.length ? (
+            <section aria-labelledby="article-sources-heading" className="mt-8 border-t border-card-border pt-5">
+              <h2 id="article-sources-heading" className="mb-3 text-xl font-bold text-gradient-start">Official resources</h2>
+              <ul className="list-disc space-y-2 pl-6 text-base leading-7 text-slate-700">
+                {post.sources.map((source) => (
+                  <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="font-medium text-gradient-start underline-offset-4 hover:underline">{source.label}</a></li>
+                ))}
+              </ul>
             </section>
           ) : null}
           {post.conclusion ? (
